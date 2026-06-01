@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "luxname",
+  "version": "${version}",
+  "name": "LuxName",
+  "description": "Use /rename in chat to give items custom color-coded names. Client-side, no server mod needed.",
+  "authors": ["AstroDaRandomBoi"],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/luxname",
+    "sources": "https://github.com/EquiticeDaRandomBoi/LuxName",
+    "issues": "https://github.com/EquiticeDaRandomBoi/LuxName/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/luxname/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.equitice.luxname.LuxName"] },
+  "mixins": ["luxname.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=26.1 <27",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
